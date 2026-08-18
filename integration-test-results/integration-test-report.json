@@ -1,0 +1,59 @@
+{
+  "timestamp": "Tue Aug 18 12:58:58 CST 2026",
+  "harness_info": {
+    "version": "unknown",
+    "path": "/home/bozo/dsh-improvements"
+  },
+  "summary": {
+    "harness_version": "unknown",
+    "total_plugins": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "details": [
+    {
+      "plugin_name": "loadingvx/deepseek-harness-workbench-plugin",
+      "overall_passed": true,
+      "checks": {
+        "manifest_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": []
+        },
+        "compatibility_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": [
+            "Found compatibility indicators: deepseek, harness"
+          ]
+        },
+        "structure_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "plugin_name": "giiiiiithub/terminal",
+      "overall_passed": true,
+      "checks": {
+        "manifest_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": []
+        },
+        "compatibility_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": []
+        },
+        "structure_check": {
+          "passed": true,
+          "errors": [],
+          "warnings": []
+        }
+      }
+    }
+  ]
+}
